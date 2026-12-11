@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mimichat_natural",
+  "version": "${version}",
+  "name": "MimiChat - Borya Natural Companion",
+  "description": "Adds context-aware, humorous and conversational behavior to Borya alongside MimiChat.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.mimichat.natural.BoryaNaturalClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.5",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "mimichat": ">=1.1.0",
+    "mcfriend": "*"
+  }
+}
